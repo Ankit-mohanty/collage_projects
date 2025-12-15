@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Glass Calendar</title>
+    <!-- Google Fonts: Outfit for a modern, clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="calendar-container">
+        <div class="calendar-header">
+            <div class="month-year">
+                <h2 id="current-month">September</h2>
+                <p id="current-year">2023</p>
+            </div>
+            <div class="calendar-nav">
+                <button id="prev-btn" class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button id="today-btn">Today</button>
+                <button id="next-btn" class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <div class="calendar-body">
+            <ul class="weeks">
+                <li>Sun</li>
+                <li>Mon</li>
+                <li>Tue</li>
+                <li>Wed</li>
+                <li>Thu</li>
+                <li>Fri</li>
+                <li>Sat</li>
+            </ul>
+            <ul class="days" id="calendar-days">
+                <!-- Days will be rendered here by JS -->
+            </ul>
+        </div>
+        
+        <div class="calendar-footer">
+            <div class="selected-date-display hidden" id="selected-date-display">
+                <span id="selected-date-text">Select a date</span>
+                <button class="add-event-btn" id="open-modal-btn"><i class="fa-solid fa-plus"></i></button>
+            </div>
+            <div class="current-time" id="clock">12:00 PM</div>
+        </div>
+    </main>
+
+    <!-- Event Modal -->
+    <div id="event-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h3>Add Event</h3>
+            <p id="modal-date">Date here</p>
+            <input type="text" id="event-input" placeholder="Event Name...">
+            <button id="save-event-btn">Save Event</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

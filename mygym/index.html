@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPro - Transform Your Body</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                </svg>
+                <span class="logo-text">FitPro</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#plans">Plans</a>
+                <a href="#diet">Diet</a>
+                <a href="#about">About</a>
+            </div>
+
+            <button class="join-btn desktop-only">Join Now</button>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home">Home</a>
+            <a href="#plans">Plans</a>
+            <a href="#diet">Diet</a>
+            <a href="#about">About</a>
+            <button class="join-btn">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Transform</span>
+                <span class="hero-line-break">Your Body</span>
+            </h1>
+            <p class="hero-subtitle">
+                Join the ultimate fitness community. Expert trainers, custom diet plans, and state-of-the-art equipment.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary">
+                    Start Free Trial 
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <button class="btn-secondary">Watch Video</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Active Members</div>
+            </div>
+
+            <div class="stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/>
+                </svg>
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Expert Trainers</div>
+            </div>
+
+            <div class="stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                </svg>
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Gym Access</div>
+            </div>
+
+            <div class="stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                </svg>
+                <div class="stat-number">200+</div>
+                <div class="stat-label">Equipment</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section id="plans" class="plans">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="gradient-text">Membership Plans</span>
+            </h2>
+            <p class="section-subtitle">Choose the perfect plan for your fitness journey</p>
+        </div>
+
+        <div class="plans-grid">
+            <!-- Basic Plan -->
+            <div class="plan-card">
+                <div class="plan-icon basic-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                    </svg>
+                </div>
+                <h3 class="plan-name">Basic</h3>
+                <div class="plan-price">
+                    <span class="price">$29</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="plan-features">
+                    <li>Access to gym equipment</li>
+                    <li>Locker room access</li>
+                    <li>Free WiFi</li>
+                    <li>Mobile app access</li>
+                    <li>2 guest passes/month</li>
+                </ul>
+                <button class="plan-btn">Get Started</button>
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="plan-card popular">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="plan-icon premium-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                    </svg>
+                </div>
+                <h3 class="plan-name">Premium</h3>
+                <div class="plan-price">
+                    <span class="price">$59</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="plan-features">
+                    <li>Everything in Basic</li>
+                    <li>Group fitness classes</li>
+                    <li>Personal trainer (2 sessions/month)</li>
+                    <li>Nutrition consultation</li>
+                    <li>Sauna & steam room</li>
+                    <li>5 guest passes/month</li>
+                </ul>
+                <button class="plan-btn primary">Get Started</button>
+            </div>
+
+            <!-- Elite Plan -->
+            <div class="plan-card">
+                <div class="plan-icon elite-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                    </svg>
+                </div>
+                <h3 class="plan-name">Elite</h3>
+                <div class="plan-price">
+                    <span class="price">$99</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="plan-features">
+                    <li>Everything in Premium</li>
+                    <li>Unlimited personal training</li>
+                    <li>Custom meal plans</li>
+                    <li>Body composition analysis</li>
+                    <li>Priority class booking</li>
+                    <li>Massage therapy (2 sessions/month)</li>
+                    <li>Unlimited guest passes</li>
+                </ul>
+                <button class="plan-btn">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diet Plans -->
+    <section id="diet" class="diet">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="gradient-text">Custom Diet Plans</span>
+            </h2>
+            <p class="section-subtitle">Personalized nutrition plans designed by certified dietitians</p>
+        </div>
+
+        <div class="diet-grid">
+            <!-- Weight Loss -->
+            <div class="diet-card">
+                <div class="diet-icon green-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    </svg>
+                </div>
+                <div class="diet-content">
+                    <h3 class="diet-name">Weight Loss</h3>
+                    <div class="diet-calories">1500-1800 cal/day</div>
+                    <p class="diet-description">High protein, low carb meals designed to burn fat while maintaining muscle mass.</p>
+                    <div class="diet-meals">
+                        <div class="meal-item">Breakfast</div>
+                        <div class="meal-item">Morning Snack</div>
+                        <div class="meal-item">Lunch</div>
+                        <div class="meal-item">Evening Snack</div>
+                        <div class="meal-item">Dinner</div>
+                    </div>
+                    <button class="diet-btn">View Full Plan</button>
+                </div>
+            </div>
+
+            <!-- Muscle Gain -->
+            <div class="diet-card">
+                <div class="diet-icon red-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                    </svg>
+                </div>
+                <div class="diet-content">
+                    <h3 class="diet-name">Muscle Gain</h3>
+                    <div class="diet-calories">2500-3000 cal/day</div>
+                    <p class="diet-description">High calorie, protein-rich meals to support muscle growth and recovery.</p>
+                    <div class="diet-meals">
+                        <div class="meal-item">Breakfast</div>
+                        <div class="meal-item">Mid-Morning</div>
+                        <div class="meal-item">Lunch</div>
+                        <div class="meal-item">Pre-Workout</div>
+                        <div class="meal-item">Post-Workout</div>
+                        <div class="meal-item">Dinner</div>
+                    </div>
+                    <button class="diet-btn">View Full Plan</button>
+                </div>
+            </div>
+
+            <!-- Balanced Nutrition -->
+            <div class="diet-card">
+                <div class="diet-icon blue-gradient">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                </div>
+                <div class="diet-content">
+                    <h3 class="diet-name">Balanced Nutrition</h3>
+                    <div class="diet-calories">2000-2200 cal/day</div>
+                    <p class="diet-description">Well-rounded meals for overall health and fitness maintenance.</p>
+                    <div class="diet-meals">
+                        <div class="meal-item">Breakfast</div>
+                        <div class="meal-item">Snack</div>
+                        <div class="meal-item">Lunch</div>
+                        <div class="meal-item">Snack</div>
+                        <div class="meal-item">Dinner</div>
+                    </div>
+                    <button class="diet-btn">View Full Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <h2 class="cta-title">Ready to Start Your Journey?</h2>
+            <p class="cta-subtitle">Join thousands of members transforming their lives every day</p>
+            <button class="cta-btn">Get Started Today</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h.01M6.5 17.5h.01M17.5 6.5h.01M17.5 17.5h.01M6 12h3m6 0h3M9 6v12m6-12v12"/>
+                    </svg>
+                    <span>FitPro</span>
+                </div>
+                <p class="footer-text">Transform your body, transform your life.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 FitPro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS FITNESS | Client Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-mesh"></div>
+
+    <div class="main-container">
+        
+        <!-- Left Panel: Visuals -->
+        <div class="visual-panel">
+            <div class="visual-content">
+                <div class="brand">NEXUS</div>
+                <div class="slider-text">
+                    <h2 id="dynamic-text">Future of Fitness</h2>
+                    <p>Experience AI-driven <span class="highlight">Diet Plans</span> and adaptive <span class="highlight">Subscription Pricing</span>.</p>
+                </div>
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="val">5k+</span>
+                        <span class="label">Users</span>
+                    </div>
+                    <div class="stat">
+                        <span class="val">98%</span>
+                        <span class="label">Success</span>
+                    </div>
+                </div>
+            </div>
+            <img src="images/fitness-lifestyle.png" alt="Digital Fitness" class="bg-img">
+            <div class="overlay"></div>
+        </div>
+
+        <!-- Right Panel: Auth Forms -->
+        <div class="auth-panel">
+            <div class="tab-switcher">
+                <button class="tab-btn active" data-target="login">Log In</button>
+                <button class="tab-btn" data-target="signup">Sign Up</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login" class="form-content active">
+                <h3>Welcome Back</h3>
+                <p class="sub-text">Access your personalized dashboard.</p>
+
+                <div class="input-wrap">
+                    <input type="email" required>
+                    <label>Email Address</label>
+                    <ion-icon name="at-outline"></ion-icon>
+                </div>
+
+                <div class="input-wrap">
+                    <input type="password" required>
+                    <label>Password</label>
+                    <ion-icon name="finger-print-outline"></ion-icon>
+                </div>
+
+                <div class="form-actions">
+                    <div class="check">
+                        <input type="checkbox" id="rem">
+                        <label for="rem">Remember</label>
+                    </div>
+                    <a href="#">Recovery?</a>
+                </div>
+
+                <button type="submit" class="cta-btn">
+                    <span>Enter Nexus</span>
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </button>
+            </form>
+
+            <!-- Signup Form -->
+            <form id="signup" class="form-content">
+                <h3>Start Your Journey</h3>
+                <p class="sub-text">Join the best fitness evolution.</p>
+
+                <div class="input-wrap">
+                    <input type="text" required>
+                    <label>Username</label>
+                    <ion-icon name="person-outline"></ion-icon>
+                </div>
+
+                <div class="input-wrap">
+                    <input type="email" required>
+                    <label>Email Address</label>
+                    <ion-icon name="at-outline"></ion-icon>
+                </div>
+
+                <div class="input-wrap">
+                    <input type="password" required>
+                    <label>Create Password</label>
+                    <ion-icon name="lock-closed-outline"></ion-icon>
+                </div>
+
+                <button type="submit" class="cta-btn secondary">
+                    <span>Create Account</span>
+                    <ion-icon name="rocket-outline"></ion-icon>
+                </button>
+            </form>
+
+            <div class="social-login">
+                <p>Or continue with</p>
+                <div class="social-icons">
+                    <button class="icon-btn"><ion-icon name="logo-google"></ion-icon></button>
+                    <button class="icon-btn"><ion-icon name="logo-apple"></ion-icon></button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
